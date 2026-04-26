@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+passlib[bcrypt]
+python-jose[cryptography]
+bcrypt
+slowapi
+pyhton-multipart
+python-dotenv
